@@ -48,9 +48,10 @@ ewfprobe, built as a standalone executable
 It opens the image read-only and never writes to it. It installs nothing and
 needs no administrator rights. It is built from ewfprobe.py in
 https://github.com/abrignoni/ewfprobe by the repository's own GitHub Actions
-workflow, and is not code signed:
+workflow. On Windows it is code signed as Alexis Brignoni; on macOS and
+Linux it is not signed:
 
-  Windows   SmartScreen may ask once before running it. Unzip to a local
+  Windows   SmartScreen may still ask once before running it. Unzip to a local
             folder rather than running from a network share.
   macOS     Gatekeeper will refuse a downloaded, unsigned program on first
             run. Right-click (Control-click) ewfprobe in Finder and choose

@@ -1053,8 +1053,9 @@ executable's output to match the source's, the export to match the disk `hdiutil
 read back, and a wrong password to be refused the same way. The window re-enters itself
 with `--cli` to run the tool, and the workflow runs that same comparison through it and
 checks the window starts and stays up. The
-executables are not code signed; the README inside each archive says what Windows
-SmartScreen and macOS Gatekeeper will ask.
+Windows executables are code signed as Alexis Brignoni (earlier releases are not), and
+each one is run again after signing. The macOS and Linux executables are not signed; the
+README inside each archive says what Gatekeeper will ask.
 
 ## Tests
 

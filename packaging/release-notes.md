@@ -12,6 +12,6 @@ Each archive holds the command line tool, the window (`ewfprobe_gui`), `README.t
 
 The window runs the command line tool by re-entering itself with `--cli`; that call went through the same comparison against `python ewfprobe.py`, and the window was started and checked to stay up, and to verify an image with its logo and icon loaded.
 
-None of the executables is code signed: Windows SmartScreen and macOS Gatekeeper will each ask once, and the README inside says what to do. Unzip to a local folder rather than running from a network share.
+The Windows executables are code signed as Alexis Brignoni, and each was run again after signing on its own architecture. The macOS and Linux executables are not signed: macOS Gatekeeper will ask once, and the README inside says what to do. Unzip to a local folder rather than running from a network share.
 
 `ewfprobe.py` needs nothing built: `python3 ewfprobe.py` works on macOS, Linux and Windows with the standard library alone, and reads encrypted Apple disk images once `pycryptodome` is installed. See the README for what it reads.
